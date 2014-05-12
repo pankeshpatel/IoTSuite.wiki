@@ -1,6 +1,12 @@
 ## Introduction
-#####  [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
-## IoT Application Development Process
-* ### Specifying domain vocabulary
-* ### Compiling vocabulary specification
-* ### Specifying application architecture
+* [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+IoT Application Development Process
+* Specifying domain vocabulary
+* Compiling vocabulary specification
+* Specifying application architecture
+* Compiling architecture specification
+* Implementing application logic
+* Specifying target deployment
+* Mapping
+* Implementing device drivers
+* Linking
