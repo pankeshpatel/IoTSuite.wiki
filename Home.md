@@ -6,3 +6,6 @@ The aim is to make IoT application development easy for stakeholders. In particu
 * To separate IoT application development into different concerns. So, stakeholders can deal with them individually, both in time (evolution) and in space (reuse across applications). 
 * To provide high-level modeling languages addressing characteristics for IoT applications. This helps stakeholders to reduce both complexity and development effort associated with IoT applications.   
 * To automate IoT application development where possible. This helps to reduce development effort of stakeholders.
+
+
+For Hello world application, we consider a building automation domain, described next
