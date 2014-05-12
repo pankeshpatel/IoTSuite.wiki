@@ -2,3 +2,11 @@ To describe the application logic of each computational service, the application
 
 
 ![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
+
+
+## Implementing Application Logic
+For each input declared by a computational service, an abstract method is generated for receiving data. This abstract method is then implemented by the application developer.
+
+From the `tempMeasurement `input of the `RoomAvgTemp `declaration in the architecture specification (Listing 2, line 4), the `onNewTempMeasurement()` abstract method is generated. This method is implemented by the application developer. Listing 4 illustrates the implementation of `onNewTempMeasurement()`. It calculates average temperate and generates `roomAvgTempMeasurement `using `setToomAvgTempMeasurement()` method.
+
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/applicationlogic-helloworld-smartoffice.png)
