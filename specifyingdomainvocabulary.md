@@ -19,3 +19,6 @@ It defines a set of various types of sensors (e.g., temperature sensor, smoke de
 
 * **Actuators: ** 
 It defines a set of various types of actuator (e.g., heater, alarm). A set of actuators is declared using the `actuators `keyword (Listing 1, line 13). Each actuator has one or more actions that are declared using the `action `keyword. An action of an actuator may take inputs specified as parameters of an action. For instance, a heater may has two actions. One is to switch off the heater and second is to set the heater according to  a user's temperature preference illustrated in Listing 1, lines 14 -16. The `SetTemp ` action takes a user's temperature preference shown in line 15.
+
+
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/vocab-helloworld-smartoffice.png)
