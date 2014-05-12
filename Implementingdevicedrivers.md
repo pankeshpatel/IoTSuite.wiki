@@ -9,4 +9,4 @@ For example, IoTSuite generates a vocabulary framework that contains the interfa
 
 ![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/interface-smartoffice.png)
 
-https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/implementation.png
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/implementation.png)
