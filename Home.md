@@ -8,4 +8,4 @@ The aim is to make IoT application development easy for stakeholders. In particu
 * To automate IoT application development where possible. This helps to reduce development effort of stakeholders.
 
 
-For Hello world application, we consider a building automation domain, described next
+For Hello world application, we consider a building automation domain, described next- [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
