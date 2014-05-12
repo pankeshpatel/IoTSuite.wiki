@@ -1,4 +1,4 @@
-Using a customized architecture grammar, the software designer specifies an application architecture using Srijan Architecture Language (SAL) (Step 3). He specifies computational services and interactions with other components. Computational services are fueled by sensors and storages (defined in the vocabulary).  They process inputs data and take appropriate decisions by triggering actuators (defined in the vocabulary specification).
+Using a customized architecture grammar, the software designer specifies an application architecture using Srijan Architecture Language (SAL) **(Step 3)**. He specifies computational services and interactions with other components. Computational services are fueled by sensors and storages (defined in the vocabulary).  They process inputs data and take appropriate decisions by triggering actuators (defined in the vocabulary specification).
 
 ![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
 
