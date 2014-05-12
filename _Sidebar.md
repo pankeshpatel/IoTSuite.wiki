@@ -1,5 +1,5 @@
 Introduction
-* [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+* [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/_HelloWorldApplication)
 
 IoT Application Development Process
 * Specifying domain vocabulary
