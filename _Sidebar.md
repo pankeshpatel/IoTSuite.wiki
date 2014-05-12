@@ -15,8 +15,3 @@ IoT Application Development Process
 * [Mapping](https://github.com/pankeshlinux/IoTSuite/wiki/Mapping)
 * [Implementing device drivers](https://github.com/pankeshlinux/IoTSuite/wiki/Implementingdevicedrivers)
 * [Linking](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)
-
-Modeling Languages
-* Srijan Vocabulary Language
-* Srijan Architecture Language
-* Srijan Deployment Language 
