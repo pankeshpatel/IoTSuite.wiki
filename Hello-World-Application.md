@@ -2,3 +2,4 @@ For Hello world application, we consider a building automation domain. A buildin
 
 
 ![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/HelloWorld-SmartOffice.png)
+
