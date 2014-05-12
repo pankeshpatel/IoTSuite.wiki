@@ -21,3 +21,5 @@ SAL offers scope constructs to define both the (1) service placement and (2) its
 
 The data interest of a computational service is used to define a cluster from which the computational service wants to receive data. The data interest can be in regions defined in the vocabulary specification.  It is defined using the `hops` keyword. The syntax of this keyword is `hops: radius: unit of radius`.  `radius` is an integer value. The `unit of radius` is a cluster value. For example, if a computational service `RoomAvgTemp` deployed on Room number 12 has a data interest `hops: i: Room`, then it wants data from all rooms starting from 12-th room  to (12+i)-th room, and all rooms starting from 12-th room to (12-i)-th room .
 
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/archspec-helloworld-smartoffice.png)
+
