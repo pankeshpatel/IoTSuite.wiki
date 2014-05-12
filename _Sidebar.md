@@ -13,5 +13,6 @@ IoT Application Development Process
 * Linking
 
 Modeling Languages
-Srijan Vocabulary Language (SVL)
-Srijan Architecture Language (SAL)
+* Srijan Vocabulary Language
+* Srijan Architecture Language
+* Srijan Deployment Language 
