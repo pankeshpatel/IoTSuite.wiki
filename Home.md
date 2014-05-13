@@ -8,11 +8,11 @@ Introducing IoTSuite - why we built it
 
 
 ### Application development process in IoTSuite
-Presenting an application development process using IoTSuite
+Presenting an application development process in IoTSuite using a Hello world Application
 
 
 ### Setup 
-A step-by-step guide to run IoTSuite
+A step-by-step guide to run IoTSuite using the Hello world Application
 
 
 
