@@ -2,12 +2,12 @@ Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Interne
 
 The documentation of this toolkit can be divided into the following for quick navigation.
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
+|         About          | Application development  |         Setup         |             Technical            |
+|:       IoTSuite       :| process using IoTSuite   |:        Guide        :|:          Documentation         :|
+|------------------------|--------------------------|-----------------------|----------------------------------|
+|                        |                          |                       |                                  |
+| Introducing IoTSuite - |                          | A step-by-step guide  | Detailed technical documentation |
+|    Why we built it?    |                          |  to running IoTSuite  |   on IoTSuite and its components |
 
 
 Questions and need any help ?
