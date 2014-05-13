@@ -10,6 +10,11 @@ The documentation of this toolkit can be divided into the following for quick na
 * [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite) 
    -- A step-by-step guide to run IoTSuite using [Hello world Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
+## Research
+  See our publications.
+
+## Presentation
+  See our presentations at various conferences, workshops, seminar, etc.
 ## Questions and need any help ?
 
 Check out our [Talk to us](https://github.com/pankeshlinux/IoTSuite/wiki/Talk-to-us) page in case you have questions and need any help.
