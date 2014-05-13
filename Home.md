@@ -2,7 +2,7 @@ Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Interne
 
 The documentation of this toolkit can be divided into the following for quick navigation.
 
-* [About IoTSuite] - Why we have built it, motivation, objectives 
+* [About IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/motivation) -- Why we have built it,   motivation, objectives 
 
 * [Application development process] in IoTSuite 
   using an example 
