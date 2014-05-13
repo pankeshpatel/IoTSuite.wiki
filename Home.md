@@ -3,8 +3,14 @@ Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Interne
 The documentation of this toolkit can be divided into the following for quick navigation.
 
 * [About IoTSuite] - Why we have built it, motivation, objectives 
-* [Application development process] in IoTSuite - An example [Hello World Application]
-* [Setup Guide] A step-by-step guide to run IoTSuite - An example [Hello world Application]
+
+* [Application development process] in IoTSuite 
+  using an example 
+  [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+
+* [Setup Guide] A step-by-step guide to run IoTSuite 
+   using an example 
+   [Hello world Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
 ## Questions and need any help ?
 
