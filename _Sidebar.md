@@ -1,5 +1,5 @@
 [Home](https://github.com/pankeshlinux/IoTSuite/wiki/Home)
-* [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+[Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
 [IoT Application Development Process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process)
 * [Specifying domain vocabulary](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Domain_Vocabulary)
