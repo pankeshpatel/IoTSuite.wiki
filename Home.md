@@ -2,12 +2,12 @@ Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Interne
 
 The documentation of this toolkit can be divided into the following for quick navigation.
 
-|         About          | Application development  |         Setup         |             Technical            |
-|:       IoTSuite       :| process using IoTSuite   |:        Guide        :|:          Documentation         :|
-|------------------------|--------------------------|-----------------------|----------------------------------|
-|                        |                          |                       |                                  |
-| Introducing IoTSuite - |                          | A step-by-step guide  | Detailed technical documentation |
-|    Why we built it?    |                          |  to running IoTSuite  |   on IoTSuite and its components |
+|         About       | App. development    |     Setup         |    Technical            |
+|:       IoTSuite    :| process in IoTSuite |:    Guide        :|:   Documentation       :|
+|---------------------|-------------------- |-------------------|-------------------------|
+|                     |                     |                   |                         |
+|Introducing IoTSuite |                     | A stepup guide     | Detailed technical documentation |
+| Why we built it?    |                     |  to develop IoTSuite | on IoTSuite and its components |
 
 
 Questions and need any help ?
