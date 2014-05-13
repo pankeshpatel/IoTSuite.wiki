@@ -3,9 +3,11 @@ This is the main source of documentation for **users**, who want to give a try t
 
 Our main aim of developing this Toolkit is to make Internet of Things (IoT) application development easy for various developers involved in the application development process. In particular, the aim is to achieve the following objectives:
 
-* To separate IoT application development into different concerns. So, stakeholders can deal with them individually, both in time (evolution) and in space (reuse across applications). 
-* To provide high-level modeling languages addressing characteristics for IoT applications. This helps stakeholders to reduce both complexity and development effort associated with IoT applications.   
-* To automate IoT application development where possible. This helps to reduce development effort of stakeholders.
+* To separate IoT application development into different concerns. So, developers can deal with them individually, both in time (evolution) and in space (reuse across applications). 
+
+* To provide high-level modeling languages addressing characteristics for IoT applications. This helps developers to reduce both complexity and development effort associated with IoT applications.   
+
+* To automate IoT application development where possible. This helps to reduce development effort of developers.
 
 Questions and need any help ?
 =============================
