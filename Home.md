@@ -11,7 +11,7 @@ The documentation of this toolkit can be divided into the following for quick na
    -- A step-by-step guide to run IoTSuite using [Hello world Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
 ## Research
-  See our publications.
+  See our [publications](https://github.com/pankeshlinux/IoTSuite/wiki/research).
 
 ## Presentation
   See our presentations at various conferences, workshops, seminar, etc.
