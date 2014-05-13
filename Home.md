@@ -15,7 +15,7 @@ The documentation of this toolkit can be divided into the following for quick na
    * Presentation - See our [presentations](http://www.slideshare.net/pankeshlinux/edit_my_uploads) 
      at various conferences, workshops, seminar, etc.
    * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
-   * One undergraduate thesis by Dimitris Soukaras, approximate date of defense Sept., 2014.
+   * One undergraduate thesis by Dimitris Soukaras, approximate date of defense in Sept., 2014.
    * One proposed PhD thesis by Ankit Desai. Ankit will use this work and extend it 
      for developing [Physical-Cyber-Social](http://knoesis.org/library/resource.php?id=1816) 
      applications.
