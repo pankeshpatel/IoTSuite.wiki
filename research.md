@@ -1,35 +1,35 @@
 ## Conference and Workshop Papers	
 
-[1] Pankesh Patel, Animesh Pathak, Thiago Teixeira, and Valerie Issarny, "_Towards Application Development for the Internet of Things_",  ACM/IFIP/USENIX 12th International Middleware conference, 2011.
+[1] Pankesh Patel, Animesh Pathak, Thiago Teixeira, and Valerie Issarny, "_Towards Application Development for the Internet of Things_",  ACM/IFIP/USENIX 12th International Middleware conference, 2011. [Link]
 	
-[2] Pankesh Patel, Animesh Pathak, Damien Cassou, and Valerie Issarny, "_Enabling High-Level Application Development in the Internet of Things_", 4th International conference on Sensor Systems and Software (S-CUBE), 2013.
+[2] Pankesh Patel, Animesh Pathak, Damien Cassou, and Valerie Issarny, "_Enabling High-Level Application Development in the Internet of Things_", 4th International conference on Sensor Systems and Software (S-CUBE), 2013.[Link]
 	
-[3] Pankesh Patel, Brice Morin, and Sanjay Chaudhary, "_A Model-driven Development Framework for Developing Sense-Compute-Control Applications_", in 36th International Conference on Software Engineering (ICSE) workshop on Modern Software Engineering Methods for Industrial Automation, 2014.
+[3] Pankesh Patel, Brice Morin, and Sanjay Chaudhary, "_A Model-driven Development Framework for Developing Sense-Compute-Control Applications_", in 36th International Conference on Software Engineering (ICSE) workshop on Modern Software Engineering Methods for Industrial Automation, 2014. [Link]
 	
-[4] Dimitris Soukaras, Pankesh Patel, and Umesh Bellur, "_A ToolSuite to Prototype Internet of Things Applications_", -- in preparation for submission to  Tool Demonstrations at 29th International Conference on Automated Software Engineering (ASE), 2014. 
+[4] Dimitris Soukaras, Pankesh Patel, and Umesh Bellur, "_A ToolSuite to Prototype Internet of Things Applications_", -- in preparation for submission to  Tool Demonstrations at 29th International Conference on Automated Software Engineering (ASE), 2014. [Link]
 	
-[5] Pankesh Patel and Sanjay Chaudhary, "_Context Aware Semantic Service Discovery_", 5th IEEE International Conference on Services (SCC) (Services part II), 2009.
+[5] Pankesh Patel and Sanjay Chaudhary, "_Context Aware Semantic Service Discovery_", 5th IEEE International Conference on Services (SCC) (Services part II), 2009. [Link]
 	
-[6] Pankesh Patel, Ajith Ranabahu, and Amit Sheth , "_Service Level Agreement in Cloud Computing_", OOPSLA Cloud Computing Workshop, 2009.
+[6] Pankesh Patel, Ajith Ranabahu, and Amit Sheth , "_Service Level Agreement in Cloud Computing_", OOPSLA Cloud Computing Workshop, 2009. [Link]
 		
-[7] Pankesh Patel, Sunil Jardosh, Sanjay Chaudhary, and Prabhat Ranjan, "_Context Aware Middleware Architecture for Wireless Sensor Network_", Sixth IEEE International Conference on Services Computing(SCC), Work-in-Progress track, 2009.
+[7] Pankesh Patel, Sunil Jardosh, Sanjay Chaudhary, and Prabhat Ranjan, "_Context Aware Middleware Architecture for Wireless Sensor Network_", Sixth IEEE International Conference on Services Computing(SCC), Work-in-Progress track, 2009. [Link]
 			
 ## Journal Papers
 
-[8] Pankesh Patel, Damien Cassou, and Brice Morin, "_Enabling High-Level Application Development for the Internet of Things_", Submitted to Journal of Systems and Software (JSS), 2014.
+[8] Pankesh Patel, Damien Cassou, and Brice Morin, "_Enabling High-Level Application Development for the Internet of Things_", Submitted to Journal of Systems and Software (JSS), 2014. [Link]
 			
-[9] Pankesh Patel, Dimitris Soukaras, Georgios Bouloukakis, and Brice Morin, "_IoTSuite: A ToolSuite to Prototype Internet of Things Applications_", Submitted to Science of Computer Programming (SCP), 2014.
+[9] Pankesh Patel, Dimitris Soukaras, Georgios Bouloukakis, and Brice Morin, "_IoTSuite: A ToolSuite to Prototype Internet of Things Applications_", Submitted to Science of Computer Programming (SCP), 2014. [Link]
 
 ## Book chapter 
-[10] Pankesh Patel,Dimitris Soukaras, Umesh Bellur, Tie Luo, Sanjay Chaudhary, "_An Application Development Framework for Developing Cyber Physical Systems_", in preperation of submission to Cyber Physical Systems: From Theory to Practice, to be published by CRC press, USA.
+[10] Pankesh Patel,Dimitris Soukaras, Umesh Bellur, Tie Luo, Sanjay Chaudhary, "_An Application Development Framework for Developing Cyber Physical Systems_", in preperation of submission to Cyber Physical Systems: From Theory to Practice, to be published by CRC press, USA. [Link]
 			
 ## Technical Papers
 
-[12] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. 		
+[12] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link] 		
 		 
-[13] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012.
+[13] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012. [Link]
 
 
 ## Thesis
 
-[14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. 	
+[14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. [Link] 	
