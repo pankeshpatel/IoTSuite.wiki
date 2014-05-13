@@ -2,9 +2,9 @@ Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Interne
 
 The documentation of this toolkit can be divided into the following for quick navigation.
 
-* About IoTSuite [here]
-* Application development process [here] in IoTSuite using Hello World Application
-* Setup Guide [here] - A step-by-step guide to run IoTSuite using the Hello world Application
+* [About IoTSuite] - Why we have built it, motivation, objectives 
+* [Application development process] in IoTSuite - An example [Hello World Application]
+* [Setup Guide] A step-by-step guide to run IoTSuite - An example [Hello world Application]
 
 ## Questions and need any help ?
 
