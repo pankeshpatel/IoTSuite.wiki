@@ -1,14 +1,14 @@
-Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Internet of Things Applications. 
+Welcome to IoTSuite – An open-source ToolSuite/ToolKit for Prototyping Internet of Things (IoT) Applications. The aim of this toolkit is to make IoT application development easy for various stakeholders involved in the development process.
 
-Our main aim of developing this Toolkit is to make Internet of Things (IoT) application development easy for various developers involved in the application development process. In particular, the aim is to achieve the following objectives:
+The documentation of this toolkit can be divided into the following for quick navigation.
 
-* To separate IoT application development into different concerns. So, developers can deal with them individually, both in time (evolution) and in space (reuse across applications). 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
-* To provide high-level modeling languages addressing characteristics for IoT applications. This helps developers to reduce both complexity and development effort associated with IoT applications.   
 
-* To automate IoT application development where possible. This helps to reduce development effort of developers.
-
-This is the main source of documentation for **users**, who want to give a try to this toolkit (found here). Currently, we are in process of writing documentation for **developers**, who wants to contribute the IoTSuite project (found here).
 
 Questions and need any help ?
 =============================
