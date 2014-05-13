@@ -26,12 +26,12 @@
 			
 ### Technical Papers
 
-[12] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link](http://hal.archives-ouvertes.fr/docs/00/78/83/66/PDF/Ease_of_application_development_in_the_Internet_of_Things.pdf)		
+[11] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link](http://hal.archives-ouvertes.fr/docs/00/78/83/66/PDF/Ease_of_application_development_in_the_Internet_of_Things.pdf)		
 		 
-[13] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012. [Link](http://hal.inria.fr/docs/00/73/20/94/PDF/main.pdf)
+[12] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012. [Link](http://hal.inria.fr/docs/00/73/20/94/PDF/main.pdf)
 
 
 ### Thesis
 
-[14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. 
+[13] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. 
 [Link](http://tel.archives-ouvertes.fr/tel-00927150/)
