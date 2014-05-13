@@ -10,7 +10,8 @@ The documentation of this toolkit can be divided into the following for quick na
 * [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite) 
    -- A step-by-step guide to run IoTSuite using [Hello world Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
-<iframe src="http://www.slideshare.net/slideshow/embed_code/34619650" width="427" height="356" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px 1px 0; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="https://www.slideshare.net/pankeshlinux/a-tool-suite-for-prototyping-internet-of-things-applications" title="A tool suite for prototyping internet of things applications" target="_blank">A tool suite for prototyping internet of things applications</a> </strong> from <strong><a href="http://www.slideshare.net/pankeshlinux" target="_blank">Pankesh Patel</a></strong> </div>
+[http://slid.es](http://slid.es)
+
 
 ## Academics
    * Research - See our [publications](https://github.com/pankeshlinux/IoTSuite/wiki/research).
