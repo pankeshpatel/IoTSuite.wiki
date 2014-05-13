@@ -24,4 +24,4 @@
 
 * [Linking](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)
 
-Application Development Using IoTSuite
+[Application Development Using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite)
