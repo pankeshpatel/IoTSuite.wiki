@@ -1,6 +1,6 @@
 ## Conference and Workshop Papers	
 
-[1] Pankesh Patel, Animesh Pathak, Thiago Teixeira, and Valerie Issarny, "_Towards Application Development for the Internet of Things_",  ACM/IFIP/USENIX 12th International Middleware conference, 2011. [Link]
+[1] Pankesh Patel, Animesh Pathak, Thiago Teixeira, and Valerie Issarny, "_Towards Application Development for the Internet of Things_",  ACM/IFIP/USENIX 12th International Middleware conference, 2011. [Link](http://dl.acm.org/citation.cfm?id=2093195)
 	
 [2] Pankesh Patel, Animesh Pathak, Damien Cassou, and Valerie Issarny, "_Enabling High-Level Application Development in the Internet of Things_", 4th International conference on Sensor Systems and Software (S-CUBE), 2013.[Link]
 	
@@ -25,11 +25,12 @@
 			
 ## Technical Papers
 
-[12] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link] 		
+[12] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link](http://hal.archives-ouvertes.fr/docs/00/78/83/66/PDF/Ease_of_application_development_in_the_Internet_of_Things.pdf)		
 		 
-[13] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012. [Link]
+[13] Pankesh Patel, "_Enabling High-level Application Development in the Internet of  Things_", Tech-report,  2012. [Link](http://hal.inria.fr/docs/00/73/20/94/PDF/main.pdf)
 
 
 ## Thesis
 
-[14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. [Link] 	
+[14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. 
+[Link](http://tel.archives-ouvertes.fr/docs/00/92/71/50/PDF/these.pdf)
