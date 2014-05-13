@@ -34,4 +34,4 @@
 ### Thesis
 
 [14] Pankesh Patel, "_Enabling High-Level Application Development for the Internet of Things_", 2013. 
-[Link](http://tel.archives-ouvertes.fr/docs/00/92/71/50/PDF/these.pdf)
+[Link](http://tel.archives-ouvertes.fr/tel-00927150/)
