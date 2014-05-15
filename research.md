@@ -22,9 +22,9 @@
 [contact me in case you need a soft copy]
 
 ###  Book chapter 
-[10] Pankesh Patel,Dimitris Soukaras, Umesh Bellur, Tie Luo, Sanjay Chaudhary, "_An Application Development Framework for Developing Cyber Physical Systems_", in preperation of submission to Cyber Physical Systems: From Theory to Practice, to be published by CRC press, USA. [contact me in case you need a soft copy]
+[10] Pankesh Patel,Dimitris Soukaras, Umesh Bellur, Tie Luo, Sanjay Chaudhary, "_An Application Development Framework for Developing Cyber Physical Systems_", in preparation of submission to Cyber Physical Systems: From Theory to Practice, to be published by CRC press, USA. [contact me in case you need a soft copy]
 			
-### Technical Papers
+### Technical Reports
 
 [11] Pankesh Patel, Ajay Kattepur, Damien Cassou, and Georgios Bouloukakis, "_Evaluating the Ease of Application development for the Internet of Things_", Tech-report, 2013. [Link](http://hal.archives-ouvertes.fr/docs/00/78/83/66/PDF/Ease_of_application_development_in_the_Internet_of_Things.pdf)		
 		 
