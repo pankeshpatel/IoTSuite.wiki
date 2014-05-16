@@ -2,6 +2,6 @@ The application development using IoTSuite involves a specific [application deve
 
 We provide two interfaces through which developer can use IoTSuite for generating device-specific code that result in a distributed software system collaboratively hosted by individual devices.
 
-[Command-Line Interface](https://github.com/pankeshlinux/IoTSuite/wiki/commandline_interface)
+1. [Command-Line Interface](https://github.com/pankeshlinux/IoTSuite/wiki/commandline_interface)
 
-[Eclipse Plugin interface](https://github.com/pankeshlinux/IoTSuite.wiki.git)
+2. [Eclipse Plugin interface](https://github.com/pankeshlinux/IoTSuite.wiki.git)
