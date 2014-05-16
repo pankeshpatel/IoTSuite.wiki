@@ -12,7 +12,7 @@ This stage involves the following steps:
      [For detail - how can developer write  vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 
 3. Copy the "**vocab.txt**" file into "**Spec**" folder. You can find this folder in the directory 
-    where you put **IoTSuite **project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
+    where you put **IoTSuite** project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
     you have to copy "**vocab.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 ### 2. **Compiling vocabulary specification.** 
