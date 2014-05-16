@@ -44,6 +44,8 @@ This stage involves the following steps:
 
 ### 4. **Compiling architecture specification.** 
 
+![Compiling architecture specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-architecture-specification.png)
+
 [For understanding theory behind compiling architecture specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Architecture_Specification)]
 
 ### 5. **Implementing application logic.** 
@@ -63,6 +65,9 @@ This stage involves the following steps:
 
 ### 7. **Mapping.** 
 
+![Mapping](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/mapper-visio.png)
+
+
 [For understanding theory behind Mapping stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Mapping)]
 
 ### 8. **Implementing device drivers.** 
@@ -71,5 +76,6 @@ For detail - how can developer write device drivers, please refer this [link] (h
 
 ### 9. **Linking.** 
 
-[For understanding theory behind Linking stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)]
+![Linking](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/linker.png)
 
+[For understanding theory behind Linking stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)]
