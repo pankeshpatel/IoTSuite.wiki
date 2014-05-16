@@ -2,22 +2,22 @@ The application development using IoTSuite involves a specific [application deve
 
 Application development using IoTSuite involves the following steps:
 
-1. **Specifying Domain Vocabulary.** [For detail - how can developer writes vocabulary specification, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
+1. **Specifying Domain Vocabulary.** [For detail - how can developer write vocabulary specification, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 
 2. **Compiling vocabulary specification.** [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
 
-3. **Specifying application architecture.** [For detail - how can developer writes architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
+3. **Specifying application architecture.** [For detail - how can developer write architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
 
 4. **Compiling architecture specification.** [For understanding theory behind compiling architecture specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Architecture_Specification)]
 
-5. **Implementing application logic.** [For detail - how can developer writes application logic, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Application_Logic).]
+5. **Implementing application logic.** [For detail - how can developer write application logic, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Application_Logic).]
 
-6. **Specifying target deployment.** For detail - how can developer writes target deployment, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment).]
+6. **Specifying target deployment.** For detail - how can developer write target deployment, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment).]
 
 
 7. **Mapping.** [For understanding theory behind Mapping stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Mapping)]
 
-8. **Implementing device drivers.** For detail - how can developer writes device drivers, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Device_Drivers).]
+8. **Implementing device drivers.** For detail - how can developer write device drivers, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Device_Drivers).]
 
 9. **Linking.** [For understanding theory behind Linking stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)]
 
