@@ -4,7 +4,7 @@ Application development using IoTSuite involves the following steps:
 
 1. **Specifying Domain Vocabulary.** [For detail - how can developer writes vocabulary specification, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 
-2. **Compiling vocabulary specification.** [For understanding theory behind compiling architecture specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
+2. **Compiling vocabulary specification.** [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
 
 3. **Specifying application architecture.** [For detail - how can developer writes architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
 
