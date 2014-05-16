@@ -28,12 +28,19 @@ In Eclipse, you can invoke IoTSuite in the following way:
    
 ![Compiling Vocabulary Specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-vocabulary-specification.png)
    
-
-
-
 ### 3. **Specifying application architecture.** 
 
-[For detail - how can developer write architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
+This stage involves the following steps:
+
+1. Create "**arch.txt**" file.
+
+2. Write architecture specification in the "**arch.txt**" file. 
+   [For detail - how can developer write architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
+
+3. Copy the "**arch.txt**" file into "**Spec**" folder. You can find this folder in the directory 
+   where you put **IoTSuite **project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
+   you have to copy "**vocab.txt**" file into the "D:/IoTSuite/Spec/" path.
+
 
 ### 4. **Compiling architecture specification.** 
 
