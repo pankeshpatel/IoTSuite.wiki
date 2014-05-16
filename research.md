@@ -21,7 +21,7 @@
 [9] Pankesh Patel, Dimitris Soukaras, Georgios Bouloukakis, and Brice Morin, "_IoTSuite: A ToolSuite to Prototype Internet of Things Applications_", Submitted to Science of Computer Programming (SCP), 2014. 
 [contact me in case you need a soft copy]
 
-###  Book chapter 
+###  Book Chapter 
 [10] Pankesh Patel,Dimitris Soukaras, Umesh Bellur, Tie Luo, Sanjay Chaudhary, "_An Application Development Framework for Developing Cyber Physical Systems_", in preparation of submission to Cyber Physical Systems: From Theory to Practice, to be published by CRC press, USA. [contact me in case you need a soft copy]
 			
 ### Technical Reports
