@@ -6,12 +6,12 @@ Application development using IoTSuite involves the following steps:
 
 This stage involves the following steps:
 
-   1. Create "vocab.txt" file.
+1. Create "vocab.txt" file.
 
-   2. Write vocabulary specification in the "vocab.txt" file. 
+2. Write vocabulary specification in the "vocab.txt" file. 
      [For detail - how can developer write    vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 
- 3. Copy the "vocab.txt" file into "Spec" folder. You can find this folder in the directory 
+3. Copy the "vocab.txt" file into "Spec" folder. You can find this folder in the directory 
     where you put IoTSuite project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
     you have to copy "vocab.txt" file into the "D:/IoTSuite/Spec/" path.
 
