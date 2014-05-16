@@ -39,7 +39,7 @@ This stage involves the following steps:
 
 3. Copy the "**arch.txt**" file into "**Spec**" folder. You can find this folder in the directory 
    where you put **IoTSuite** project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
-   you have to copy "**vocab.txt**" file into the "D:/IoTSuite/Spec/" path.
+   you have to copy "**arch.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 
 ### 4. **Compiling architecture specification.** 
