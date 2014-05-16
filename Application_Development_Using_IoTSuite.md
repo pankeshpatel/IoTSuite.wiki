@@ -22,8 +22,8 @@ This stage involves the following steps:
 This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - "compile-vocab-spec")  (2) a path where you want to generates output. (for instance, "D:\Template\")
 
 In Eclipse, you can invoke IoTSuite in the following way:
- 1. Go to "Run" Menu 
- 2. Go to "Run Configuration"
+ 1. Please see the [Setup guide]() before go to the next step.
+ 2. Go to "Run" Menu > "Run Configuration" > Press "Argument" Tab 
  3. Write the following two line command in the Argument tab, as shown in the following image.
    
 ![Compiling Vocabulary Specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-vocabulary-specification.png)
