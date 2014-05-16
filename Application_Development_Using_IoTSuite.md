@@ -8,6 +8,8 @@ Application development using IoTSuite involves the following steps:
 
 
 
+
+
 ### 2. **Compiling vocabulary specification.** 
 
 [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
