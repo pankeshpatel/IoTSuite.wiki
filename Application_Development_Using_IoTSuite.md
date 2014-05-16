@@ -4,4 +4,4 @@ We provide two interfaces through which developer can use IoTSuite for generatin
 
 1. [Command-Line Interface](https://github.com/pankeshlinux/IoTSuite/wiki/commandline_interface)
 
-2. [Eclipse Plugin interface](https://github.com/pankeshlinux/IoTSuite.wiki.git)
+2. [Eclipse Plugin Interface](https://github.com/pankeshlinux/IoTSuite.wiki.git)
