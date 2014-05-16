@@ -52,8 +52,14 @@ This stage involves the following steps:
 
 ### 6. **Specifying target deployment.** 
 
-For detail - how can developer write target deployment, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment).]
+1. Create "**deply.txt**" file.
 
+2. Write deployment specification in the "**deply.txt**" file. 
+   For detail - how can developer write target deployment, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment).]
+
+3. Copy the "**deply.txt**" file into "**Spec**" folder. You can find this folder in the directory 
+   where you put **IoTSuite** project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
+   you have to copy "**deply.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 ### 7. **Mapping.** 
 
