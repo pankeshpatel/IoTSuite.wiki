@@ -38,7 +38,7 @@ This stage involves the following steps:
    [For detail - how can developer write architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
 
 3. Copy the "**arch.txt**" file into "**Spec**" folder. You can find this folder in the directory 
-   where you put **IoTSuite **project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
+   where you put **IoTSuite** project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
    you have to copy "**vocab.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 
