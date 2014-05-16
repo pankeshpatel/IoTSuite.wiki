@@ -6,25 +6,25 @@ Application development using IoTSuite involves the following steps:
 
 This stage involves the following steps:
 
-1. Create "vocab.txt" file.
+1. Create "**vocab.txt**" file.
 
-2. Write vocabulary specification in the "vocab.txt" file. 
-     [For detail - how can developer write    vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
+2. Write vocabulary specification in the "**vocab.txt**" file. 
+     [For detail - how can developer write  vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 
-3. Copy the "vocab.txt" file into "Spec" folder. You can find this folder in the directory 
-    where you put IoTSuite project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
-    you have to copy "vocab.txt" file into the "D:/IoTSuite/Spec/" path.
+3. Copy the "**vocab.txt**" file into "**Spec**" folder. You can find this folder in the directory 
+    where you put **IoTSuite **project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
+    you have to copy "**vocab.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 ### 2. **Compiling vocabulary specification.** 
 
 [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
 
-This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - "compile-vocab-spec")  (2) a path where you want to generates output. (for instance, "D:\Template\")
+This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - "**compile-vocab-spec**")  (2) a path where you want to generates output. (for instance, "**D:\Template\**")
 
 In Eclipse, you can invoke IoTSuite in the following way:
  1. Please check the [Setup Guide]() before go to the step 2.
- 2. Go to "Run" Menu > "Run Configuration" > Press "Argument" Tab 
- 3. Write the following two line command in the Argument tab, as shown in the following image.
+ 2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
+ 3. Write the following two line command in the **Argument **tab, as shown in the following image.
    
 ![Compiling Vocabulary Specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-vocabulary-specification.png)
    
