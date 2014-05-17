@@ -64,7 +64,8 @@ The compilation of the architecture framework generates an **"architecture frame
 
 1. Import "ApplicationLogic" folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press **Browse** button >  Provide path of **"ApplicationLogic"** folder (in our case, it can be found in D:\Template\ApplicationLogic) > Finish ).
 
-The following image shows the imported **"ApplicationLogic"** folder into EclipseIDE.
+The following image shows the imported **"ApplicationLogic"** folder into EclipseIDE and a place, where
+application developer writes application logic.
 
 ![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/WritingApplicationLogic-visio.png)
 
