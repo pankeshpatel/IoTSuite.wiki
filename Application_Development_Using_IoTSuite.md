@@ -62,7 +62,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 The compilation of the architecture framework generates an **"architecture framework"** in the **"ApplicationLogic"** folder, which can be found in the **"Template"** folder. To implement the application logic, a developer has to follow the following steps:
 
-1. Import "ApplicationLogic" folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press **Browse** button >  Provide path of **"ApplicationLogic"** folder (in our case, it can be found in D:\Template\ApplicationLogic) > Finish ).
+1. Import "ApplicationLogic" folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press Browse button >  Provide path of **"ApplicationLogic"** folder (in our case, it can be found in D:\Template\ApplicationLogic) > Finish ).
 
 2. Open **"Logic"** package of the **"ApplicationLogic"** folder.
 
