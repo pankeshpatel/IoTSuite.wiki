@@ -114,6 +114,8 @@ The compilation of the vocabulary specification generates an  **vocabulary frame
 The following image shows the imported **"AndroidDeviceDriver"** folder into EclipseIDE and a place, where
 device developer writes devicedriver code.
 
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/WritingDeviceDriver-vision.png)
+
 
 
 ### 9. **Linking.** 
