@@ -1,4 +1,4 @@
-The application development using IoTSuite involves an [application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) to follow. It involves writing three high-level specifications (i.e., vocabulary specification, architecture specification, deployment specification), compilation of these specifications that results into programming frameworks (i.e., vocabulary framework, architecture framework), and writing code on top of these frameworks at different stages of the application development process.
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/output-of-linker-visio.png)The application development using IoTSuite involves an [application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) to follow. It involves writing three high-level specifications (i.e., vocabulary specification, architecture specification, deployment specification), compilation of these specifications that results into programming frameworks (i.e., vocabulary framework, architecture framework), and writing code on top of these frameworks at different stages of the application development process.
 
 Application development using IoTSuite involves the following steps:
 
@@ -108,3 +108,4 @@ of [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/Hello
 
 The linker module generates projects in to "**CodeForDeployment**" folder, which is found in the "**Template**" folder.
 
+[linker output](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/output-of-linker-visio.png)
