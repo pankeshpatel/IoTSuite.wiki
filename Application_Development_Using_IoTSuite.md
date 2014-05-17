@@ -1,4 +1,5 @@
-The application development using IoTSuite involves a specific [application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process). It involves writing three high-level specifications (i.e., vocabulary specification, architecture specification, deployment specification), compilation of these specifications that results into programming framework, and writing code on top of this framework at different stages of the application development process.
+The application development using IoTSuite involves an [application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) to follow. 
+It involves writing three high-level specifications (i.e., vocabulary specification, architecture specification, deployment specification), compilation of these specifications that results into programming frameworks (i.e., vocabulary framework, architecture framework), and writing code on top of these frameworks at different stages of the application development process.
 
 Application development using IoTSuite involves the following steps:
 
