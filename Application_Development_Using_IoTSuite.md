@@ -103,4 +103,4 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 ## Final Result
 
-The output of the linker is a set of platform-specific projects for devices, specified in the deployment specification. These projects are not binaries. They need to be compiled, which can be done by any device-specific compiler designed for the target platform. In the following, we present an output of the linker module.
+The output of the linker is a set of platform-specific projects for devices, specified in the deployment specification. These projects are not binaries. They need to be compiled, which can be done by any device-specific compiler designed for the target platform. In the following, we present an output of the linker module in case of  a [deployment scenario]() of [Hello World Application]().
