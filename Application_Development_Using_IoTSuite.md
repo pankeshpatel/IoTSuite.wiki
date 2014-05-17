@@ -64,7 +64,7 @@ The compilation of the architecture framework generates an **"architecture frame
 
 1. Import "ApplicationLogic" folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press **Browse** button >  Provide path of **"ApplicationLogic"** folder (in our case, it can be found in D:\Template\ApplicationLogic) > Finish ).
 
-2. Open **"Logic" **package of the **"ApplicationLogic"** folder.
+2. Open **"Logic"** package of the **"ApplicationLogic"** folder.
 
 3. Write application logic in each generated files (i.e., LogicRoomAvgTemp.java, LogicRoomController.java)
 
