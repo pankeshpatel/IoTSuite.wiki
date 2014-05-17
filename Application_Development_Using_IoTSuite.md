@@ -103,7 +103,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 For detail - how can developer write device drivers, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Device_Drivers).]
 
-The compilation of the vocabulary specification generates an  **vocabulary framework ** in the two folders **"JavaSEDeviceDrivers"** and **"AndroidDeviceDrivers"** folder, which can be found in the **"Template"** folder. To implements the device driver, a developer has to follow the following steps:
+The compilation of the vocabulary specification generates an  **vocabulary framework** in the two folders **"JavaSEDeviceDrivers"** and **"AndroidDeviceDrivers"** folder, which can be found in the **"Template"** folder. To implements the device driver, a developer has to follow the following steps:
 
 1. Import  both **"JavaSEDeviceDrivers"** and **"AndroidDeviceDrivers"** folders into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press Browse button > Provide path of  JavaSEDeviceDrivers/AndroidDeviceDrivers folders (in our case, it can be found in D:\Template\) > Finish ).
 
@@ -115,8 +115,6 @@ The following image shows the imported **"AndroidDeviceDriver"** folder into Ecl
 device developer writes devicedriver code.
 
 ![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/WritingDeviceDriver-vision.png)
-
-
 
 ### 9. **Linking.** 
 
