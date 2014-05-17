@@ -24,7 +24,7 @@ This stage involves the invoking IoTSuite from the command-line interface. The c
 In Eclipse, you can invoke IoTSuite in the following way:
  1. Please check the [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide) before go to the step 2.
  2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
- 3. Write the following two line command in the **Argument **tab, as shown in the following image.
+ 3. Write the following two line command in the **Argument** tab, as shown in the following image.
    
 ![Compiling Vocabulary Specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-vocabulary-specification.png)
    
@@ -51,7 +51,7 @@ This stage involves the invoking IoTSuite from the command-line interface. The c
 In Eclipse, you can invoke IoTSuite in the following way:
  1. Please check the [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide) before go to the step 2.
  2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
- 3. Write the following two line command in the **Argument **tab, as shown in the following image.
+ 3. Write the following two line command in the **Argument** tab, as shown in the following image.
 
 ![Compiling architecture specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-architecture-specification.png)
 
@@ -80,7 +80,7 @@ This stage involves the invoking IoTSuite from the command-line interface. The c
 In Eclipse, you can invoke IoTSuite in the following way:
  1. Please check the [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide) before go to the step 2.
  2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
- 3. Write the following two line command in the **Argument **tab, as shown in the following image.
+ 3. Write the following two line command in the **Argument** tab, as shown in the following image.
 
 ![Mapping](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/mapper-visio.png)
 
