@@ -1,3 +1,5 @@
 Leveraging the vocabulary, the toolsuite generates **(Step 2)**: (1) a vocabulary framework to aid the device developer, (2) a customized architecture grammar according to the vocabulary to aid the software designer, and (3) a customized deployment grammar according to the vocabulary to aid the network manager. The key advantage of this customization is that domain-specific concepts defined in the vocabulary are made available to other stakeholders and can be reused across applications of the same application domain.
 
+For the next step - [Specifying application architecture](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture)
+
 ![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
