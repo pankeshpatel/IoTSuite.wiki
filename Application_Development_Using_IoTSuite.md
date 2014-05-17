@@ -103,6 +103,19 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 For detail - how can developer write device drivers, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Device_Drivers).]
 
+The compilation of the vocabulary specification generates an  **vocabulary framework ** in the two folders **"JavaSEDeviceDrivers"** and **"AndroidDeviceDrivers"** folder, which can be found in the **"Template"** folder. To implements the device driver, a developer has to follow the following steps:
+
+1. Import  both **"JavaSEDeviceDrivers"** and **"AndroidDeviceDrivers"** folders into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press Browse button > Provide path of  JavaSEDeviceDrivers/AndroidDeviceDrivers folders (in our case, it can be found in D:\Template\) > Finish ).
+
+2. Open **"deviceImpl"** package of the JavaSEDeviceDrivers/AndroidDeviceDrivers folder.
+
+3. Write device drivers code  in each generated files . In JavaSEDeviceDriver folder, you find the files name start with **"JavaSE"** (e.g., JavaSETemperatureSensor, JavaSEHeater) and in AndroidDeviceDriver folder, you find the files start with **"Android"** (e.g., AndroidTemperatureSensor, AndroidHeater).
+
+The following image shows the imported **"AndroidDeviceDriver"** folder into EclipseIDE and a place, where
+device developer writes devicedriver code.
+
+
+
 ### 9. **Linking.** 
 
 [For understanding theory behind Linking stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)]
