@@ -60,6 +60,8 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 [For detail - how can developer write application logic, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Application_Logic).]
 
+The compilation of the architecture framework generates an **"architecture framework"** in the **"ApplicationLogic"** folder, which can be found in the Template folder. 
+
 ### 6. **Specifying target deployment.** 
 
 1. Create "**deply.txt**" file.
