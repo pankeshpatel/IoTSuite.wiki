@@ -2,7 +2,7 @@ The application development using IoTSuite involves an [application development 
 
 Application development using IoTSuite involves the following steps:
 
-### 1. **Specifying domain Vocabulary.** 
+### 1. **Specifying domain vocabulary.** 
 
 This stage involves the following steps:
 
