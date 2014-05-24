@@ -4,7 +4,7 @@
 	
 [2] Pankesh Patel, Animesh Pathak, Damien Cassou, and Valerie Issarny, "_Enabling High-Level Application Development in the Internet of Things_", 4th International conference on Sensor Systems and Software (S-CUBE), 2013.[Link] (http://link.springer.com/chapter/10.1007/978-3-319-04166-7_8)
 	
-[3] Pankesh Patel, Brice Morin, and Sanjay Chaudhary, "_A Model-driven Development Framework for Developing Sense-Compute-Control Applications_", in 36th International Conference on Software Engineering (ICSE) workshop on Modern Software Engineering Methods for Industrial Automation, 2014. [Web Link is available soon, contact me in case you need a soft copy]
+[3] Pankesh Patel, Brice Morin, and Sanjay Chaudhary, "_A Model-driven Development Framework for Developing Sense-Compute-Control Applications_", in 36th International Conference on Software Engineering (ICSE) workshop on Modern Software Engineering Methods for Industrial Automation, 2014. [Link](http://dl.acm.org/citation.cfm?id=2593784)
 	
 [4] Dimitris Soukaras, Pankesh Patel, and Umesh Bellur, "_A ToolSuite to Prototype Internet of Things Applications_", -- in preparation for submission to  Tool Demonstrations at 29th International Conference on Automated Software Engineering (ASE), 2014. [Contact me in case you need a soft copy]
 	
