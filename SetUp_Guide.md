@@ -14,6 +14,8 @@ IoTSuite uses ANTLR for parsing high-level specification and generating programm
 
 ### Download IoTSuite
 IoTSuite is an Eclipse java project. So, first download IoTSuite project [here](https://github.com/pankeshlinux/IoTSuite). (Press the Download Zip button/ Clone the github reposity, as shown in the following figure) and import it into Eclipse.
+
+![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/download-IoTSuiteV-visio.png)
  
 
 ### Setup Template folder
