@@ -7,7 +7,7 @@ Setting up IoTSuite is four steps process
 
 
 ### Download Eclipse
-We recommend to download Eclipse Helio 3.6.0. 
+We recommend to download [Eclipse Helio](http://www.eclipse.org/downloads/index-helios.php). 
 
 ### Install ANTLR into Eclipse
 IoTSuite uses ANTLR for parsing high-level specification and generating programming framework.  Please install  ANTLR plug-in for eclipse. You can find installation guide here.
