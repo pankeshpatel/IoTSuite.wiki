@@ -19,7 +19,7 @@ IoTSuite is an Eclipse java project. So, first download IoTSuite project [here](
  
 
 ### Setup Template folder
-IoTSuite uses a common folder, where it generates programming framework. So, you have to setup Template folder. You can download the template folder [here](). And put this folder to a specific path (E.g., D:\Template).
+IoTSuite uses a folder, where it generates programming framework. So, you have to setup Template folder. You can download the template folder [here](https://github.com/pankeshlinux/IoTSuite-Template). And put this folder to a specific path (E.g., D:\Template).
 
 
 
