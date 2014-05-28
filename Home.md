@@ -12,8 +12,10 @@ The documentation of this toolkit can be divided into the following for quick na
 
 ## A quick look on IoTSuite
 
+<p align="center">
 <a href="http://www.slideshare.net/pankeshlinux/a-tool-suite-for-prototyping-internet-of-things-applications" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/imagesforwiki/master/ppt-scc-visio.png" 
 alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
+</p>
  
 
 
