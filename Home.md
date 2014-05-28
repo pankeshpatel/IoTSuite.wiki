@@ -13,7 +13,7 @@ The documentation of this toolkit can be divided into the following for quick na
 ## A quick look on IoTSuite
 <iframe src="http://www.slideshare.net/slideshow/embed_code/34619650" width="427" height="356" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px 1px 0; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="https://www.slideshare.net/pankeshlinux/a-tool-suite-for-prototyping-internet-of-things-applications" title="A tool suite for prototyping internet of things applications" target="_blank">A Tool Suite for Prototyping Internet of Things Applications</a> </strong> from <strong><a href="http://www.slideshare.net/pankeshlinux" target="_blank">Pankesh Patel</a></strong> </div>
 
-<a href="http://www.slideshare.net/pankeshlinux/a-tool-suite-for-prototyping-internet-of-things-applications" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/Ambox.png" 
+<a href="https://www.youtube.com/watch?v=WVLvMg62RPA" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/imagesforwiki/master/PPT-SCC.png" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
  
 
