@@ -14,3 +14,10 @@ The aim is to make IoT application development easy for stakeholders. In particu
 <a href="http://www.slideshare.net/pankeshlinux/enabling-high-level-application-development-for-internet-of-things-29756102" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/imagesforwiki/master/ppt-defense-visio.png" 
 alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
 </p>
+
+## For more detail look
+
+ * Research - See our [publications](https://github.com/pankeshlinux/IoTSuite/wiki/research).
+ * Presentation - See our [presentations](http://www.slideshare.net/pankeshlinux/edit_my_uploads) 
+     at various conferences, workshops, seminar, etc.
+ * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
