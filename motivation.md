@@ -8,4 +8,9 @@ The aim is to make IoT application development easy for stakeholders. In particu
 
 * To automate IoT application development where possible. This helps to reduce development effort of stakeholders.
 
-A quick look
+## A quick look
+
+<p align="center">
+<a href="http://www.slideshare.net/pankeshlinux/enabling-high-level-application-development-for-internet-of-things-29756102" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/imagesforwiki/master/ppt-defense-visio.png" 
+alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
+</p>
