@@ -5,7 +5,7 @@ for the next step - [Mapping](https://github.com/pankeshlinux/IoTSuite/wiki/Mapp
 
 ![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
 
-## Srijan Deployment Language (SVL)
+## Srijan Deployment Language (SDL)
 SDL offers constructs to define properties of a device. Region represents a set of device placements in terms of regions defined in a vocabulary. Resources is a subset of resources defined in a vocabulary. Type  represents a set of device type (e.g., JavaSE device, Android device) that is used to pick an appropriate device driver from a device driver repository. Mobile represents a set of two boolean values (true or false). The true value indicates a location of a device is not fixed, while the false value shows a fixed location. Listing 3 illustrates a deployment specification of the smart building application. This snippet describes a device called D1 with an attached TemperatureSensor, situated in building 15, floor 1511, room 15110, it is JavaSE enabled and non-mobile device.
 
 ![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/deployspec-helloworld-smartoffice.png)
