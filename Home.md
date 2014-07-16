@@ -25,9 +25,7 @@ alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
      at various conferences, workshops, seminar, etc.
    * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
    * One undergraduate thesis by Dimitris Soukaras, approximate date of defense in Sept., 2014.
-   * One proposed PhD thesis by Ankit Desai. Ankit will use this work and extend it 
-     for developing [Physical-Cyber-Social](http://knoesis.org/library/resource.php?id=1816) 
-     applications.
+ 
 
 ## Questions and need any help ?
 
