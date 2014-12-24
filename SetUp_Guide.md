@@ -28,6 +28,3 @@ IoTSuite uses a folder, where it generates programming framework. So, you have t
 see [Application Development using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite) 
 -- A step-by-step guide to run IoTSuite using [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
-
-## Questions and need any help ?
-Check out our [talk to us](https://github.com/pankeshlinux/IoTSuite/wiki/Talk-to-us) page in case you have questions and need any help.
