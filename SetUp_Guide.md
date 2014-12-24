@@ -12,7 +12,7 @@ We recommend to download [Eclipse Helio](http://www.eclipse.org/downloads/index-
 ### Install ANTLR into Eclipse
 IoTSuite uses ANTLR for parsing high-level specification and generating programming framework.  Please install  ANTLR plug-in for eclipse. You can find installation guide [here](http://vimeo.com/8001326).
 
-## Install git plugin for eclipse 
+### Install git plugin for eclipse 
  (Quick tutorial: http://www.vogella.com/tutorials/EclipseGit/article.html)
 
 ### Download IoTSuite
