@@ -1,0 +1,11 @@
+IoTSuite is depended on some external library. So, Before downloading ToolSuite, users have to set-up.
+
+Step 1: Download Eclipse **Helios**. We recommend to install **Eclipse IDE for Java EE Developers**  URL: http://eclipse.org/downloads/packages/release/helios/sr2 
+
+Step 2: The video for setting up ANTLR 3.x in Eclipse is available (Tutorial URL: http://vimeo.com/8001326). Make sure that you follow instructions step by step in order to setup ANTLR in Eclipse.
+
+Step 3: Install git plugin for eclipse (Quick tutorial: http://www.vogella.com/tutorials/EclipseGit/article.html)
+
+Step 4: Download IoTSuite into Eclipse 
+
+Step 6: For use of IoTSuite -- see Application Development using IoTSuite
