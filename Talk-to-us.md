@@ -9,7 +9,3 @@ The following are the primary contributors in IoTSuite till now:
 Email
 =====
 Pankesh Patel : pankeshlinux@gmail.com, Dimitris Soukaras: dsoukaras@gmail.com
-
-Skype
-=====
-Pankesh Patel:      pankesh.patel2, Dimitris Soukaras:  dimitris9055
