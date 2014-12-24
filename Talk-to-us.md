@@ -4,13 +4,13 @@ About us
 ========
 The following are the primary contributors in IoTSuite till now:
 
-Pankesh Patel (http://about.me/pankeshpatel)
+Pankesh Patel (https://www.linkedin.com/profile/view?id=41294322&trk=nav_responsive_tab_profile_pic)
 
 Dimitris Soukaras (https://www.linkedin.com/in/soukaras)
 
 Email
 =====
-Pankesh Patel : pankesh.patel@ahduni.edu.in/ pankeshlinux@gmai.com
+Pankesh Patel : pankeshlinux@gmail.com
 
 Dimitris Soukaras: dsoukaras@gmail.com
 
