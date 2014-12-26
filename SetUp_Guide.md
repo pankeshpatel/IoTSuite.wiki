@@ -24,6 +24,12 @@ IoTSuite is an Eclipse java project. So, first download IoTSuite project [here](
 ### Setup Template folder
 IoTSuite uses a folder, where it generates programming framework. So, you have to setup Template folder. You can download the template folder [here](https://github.com/pankeshlinux/IoTSuite-Template). And put this folder to a specific path (E.g., D:\Template).
 
+![](https://github.com/pankeshlinux/imagesforwiki/blob/master/ConfigureEclipseForIoTSuite.png)
+
+##Configuring eclipse for IoTSuite
+To run IoTSuite, Eclipse has to be configured. For that go to "Run" Menu > "Run Configuration" > "Java Application" > Right click on "New" > Set Name "IoTSuite" > Set "Project" and "Main Class" as shown in the following screenshot.
+
+
 ## The next step, 
 see [Application Development using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite) 
 -- A step-by-step guide to run IoTSuite using [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
