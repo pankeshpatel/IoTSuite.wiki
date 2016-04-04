@@ -13,7 +13,7 @@
 [5] Saurabh Chauhan, Pankesh Patel, Ashish Sureka, and Sanjay Chaudhary, ``Demonstration Abstract: 
 A Comprehensive framework to Design, Implement and Deploy IoT Applications'', 15th ACM/IEEE International Conference on Information Processing in Sensor Networks~(IPSN), 2016. [Contact me in case you need a soft copy]
 
-[6] Amelie Gyrard, Pankesh Patel, Amit Sheth, and Martin Serrano, ``Building the Web of Knowledge with Smart IoT Applications'' , \textbf{In preparation for submission} to IEEE Intelligent Systems, 2016. [Contact me in case you need a soft copy]	
+[6] Amelie Gyrard, Pankesh Patel, Amit Sheth, and Martin Serrano, ``Building the Web of Knowledge with Smart IoT Applications'' , in submission to  IEEE Intelligent Systems, 2016. [Contact me in case you need a soft copy]	
 
 
 **2015	**
