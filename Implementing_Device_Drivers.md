@@ -2,7 +2,7 @@ Leveraging the vocabulary, IoTSuite generate a vocabulary framework to aid the d
 
 For the next step - [Linking](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)
 
-![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
+![Figure 2 IoT Application Development Process: Overall Process](https://github.com/pankeshlinux/imagesforwiki/blob/master/developmentframework.jpg)
 
 
 For each resource declared in a vocabulary specification, interfaces are generated. Each interface contains synchronous and asynchronous abstract methods corresponding to a resource declaration. These methods are implemented by the device developer to write device specific drivers. 
