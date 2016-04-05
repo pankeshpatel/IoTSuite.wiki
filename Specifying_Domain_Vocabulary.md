@@ -2,7 +2,7 @@ The domain expert specifies a domain vocabulary using Srijan Vocabulary Language
 
 For the next step - [Compiling vocabulary specification](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification) .
 
-![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
+![Figure 2 IoT Application Development Process: Overall Process](https://github.com/pankeshlinux/imagesforwiki/blob/master/developmentframework.jpg)
 
 
 ## Srijan Vocabulary Language (SVL)
