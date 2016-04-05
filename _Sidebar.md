@@ -1,4 +1,4 @@
-[Home](https://github.com/pankeshlinux/IoTSuite/wiki/Home)
+<!-- [Home](https://github.com/pankeshlinux/IoTSuite/wiki/Home) -->
 
 [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
