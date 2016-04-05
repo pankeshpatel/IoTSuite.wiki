@@ -1,4 +1,4 @@
-###  Publications
+###  Publications ([The publications are available at ACM/IEEE. Contact [Pankesh](https://sites.google.com/site/pankeshresearch/home) in case you need a soft copy of our articles)
 
 **2016	**
 
