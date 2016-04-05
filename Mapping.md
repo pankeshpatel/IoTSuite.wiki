@@ -2,4 +2,4 @@ The mapper produces a mapping from a set of computational services to a set of d
 
 For the next step - [Implementing device drivers](https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Device_Drivers)
 
-![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
+![Figure 2 IoT Application Development Process: Overall Process](https://github.com/pankeshlinux/imagesforwiki/blob/master/developmentframework.jpg)
