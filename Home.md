@@ -4,7 +4,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 * [About IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/motivation) -- Why we have built it,   motivation, objectives 
 
-* Quick look of IoTSuite (demonstration at IPSN 2016, CPS Week 2016)  
+* Quick look of IoTSuite (demonstration at IPSN 2016, CPS Week 2016) 
 
 <p align="center"><a href="http://www.slideshare.net/pankeshlinux/iotsuite-a-framework-to-design-implement-and-deploy-iot-applications"target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/poster.JPG" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
@@ -16,7 +16,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 * IoTSuite Setup and application development using IoTSuite - [user manuals]()
 
-* A step-by-step guide to develop a [smart Home application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite 
+* A step-by-step video guide to develop a [smart Home application]  (https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite 
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=nS_Je7IzPvM" target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/IoTSuite.JPG" 
