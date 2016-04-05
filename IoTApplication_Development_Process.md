@@ -2,5 +2,5 @@ To provide the reader necessary background, this section summarizes our IoT appl
 
 Stakeholders carry out the following steps in order to develop an IoT application using our approach (Described next-[Specifying domain vocabulary](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Domain_Vocabulary)).
 
-![Figure 2 IoT Application Development Process: Overall Process](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/ToolSuite-Process.png)
+![Figure 2 IoT Application Development Process: Overall Process](https://github.com/pankeshlinux/imagesforwiki/blob/master/developmentframework.jpg)
 
