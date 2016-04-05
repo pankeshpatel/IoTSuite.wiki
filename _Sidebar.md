@@ -1,8 +1,8 @@
-<!-- [Home](https://github.com/pankeshlinux/IoTSuite/wiki/Home) -->
+<!-- [Home](https://github.com/pankeshlinux/IoTSuite/wiki/Home) 
 
-[Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+ [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
-[IoT Application Development Process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process)
+ [IoT Application Development Process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process)
 * [Specifying domain vocabulary](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Domain_Vocabulary)
 
 * [Compiling vocabulary specification]
@@ -25,4 +25,4 @@
 
 * [Linking](https://github.com/pankeshlinux/IoTSuite/wiki/Linking)
 
-[Application Development Using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite)
+[Application Development Using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite) -->
