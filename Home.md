@@ -5,7 +5,7 @@ The documentation of this toolkit can be divided into the following for quick na
 * [About IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/motivation) -- Why we have built it,   motivation, objectives 
 
 * [Application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) 
- in IoTSuite using [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
+ in IoTSuite using [Smart Home Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication)
 
 * IoTSuite is depended on some external library. So before application development using IoTSuite, 
   users have to make his PC ready. See [setting up machine for IoTSuite]   (https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide)
