@@ -14,7 +14,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=nS_Je7IzPvM" target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/IoTSuite.JPG" 
-alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
 
