@@ -2,5 +2,5 @@ We consider a building automation domain. A building cluster might consist of se
 
 ![](https://github.com/pankeshlinux/imagesforwiki/blob/master/dataflow.jpg)
 
-In the next section, we briefly illustrate each step of IoT application development. 
-[IoT Application Development Process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process)
+<! -- In the next section, we briefly illustrate each step of IoT application development. 
+[IoT Application Development Process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) -->
