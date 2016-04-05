@@ -5,24 +5,24 @@ About us
 The following are the primary contributors in IoTSuite till now:
 
 2016-Present
- * [Pankesh Patel] (https://www.linkedin.com/in/pankeshpatel), 
- * [Saurabh Chauhan] (https://in.linkedin.com/in/saurabhbchauhan)
- * [Ashish Sureka] (http://www.software-analytics.in/)
+ * Pankesh Patel
+ * Saurabh Chauhan
+ * Ashish Sureka
 
 2014-2015
-  * [Pankesh Patel] (https://www.linkedin.com/in/pankeshpatel),
-  * [Saurabh Chauhan] (https://in.linkedin.com/in/saurabhbchauhan)
+  * Pankesh Patel
+  * Saurabh Chauhan 
 
 2013-2014
-  * [Pankesh Patel] (https://www.linkedin.com/in/pankeshpatel),
-  * [Dimitris Soukaras] (https://www.linkedin.com/in/soukaras),
+  * Pankesh Patel
+  * Dimitris Soukaras
 
 2010 - 2013
-  * [Pankesh Patel] (https://www.linkedin.com/in/pankeshpatel),
+  * Pankesh Patel
 
 Email
 =====
-* Pankesh Patel : dr.pankesh.patel@gmail.com, 
-* Saurabh Chauhan: chauhan.saurabh.b@gmail.com,
-* Ashish Sureka: ashish.sureka@in.abb.com, 
-* Dimitris Soukaras: dsoukaras@gmail.com,
+* Pankesh Patel[HomePage](https://www.linkedin.com/in/pankeshpatel): dr.pankesh.patel@gmail.com, 
+* Saurabh Chauhan [HomePage](https://in.linkedin.com/in/saurabhbchauhan) : chauhan.saurabh.b@gmail.com,
+* Ashish Sureka [HomePage] (http://www.software-analytics.in/): ashish.sureka@in.abb.com, 
+* Dimitris Soukaras[HomePage](https://www.linkedin.com/in/soukaras): dsoukaras@gmail.com,
