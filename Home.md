@@ -18,7 +18,7 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
 
-- [Youtube Video]()
+
 
 <!-- [Youtube Video](https://www.youtube.com/watch?v=nS_Je7IzPvM) -->
 
