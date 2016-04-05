@@ -10,9 +10,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 * IoTSuite Setup and application development using IoTSuite - [user manuals]()
 
-* A step-by-step guide to develop a [smart Home application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite - 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nS_Je7IzPvM" frameborder="0" allowfullscreen>YouTube</iframe>
+* A step-by-step guide to develop a [smart Home application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite - [Youtube Video](https://www.youtube.com/watch?v=nS_Je7IzPvM)
 
 <!-- [Youtube Video](https://www.youtube.com/watch?v=nS_Je7IzPvM) -->
 
