@@ -19,7 +19,7 @@ The documentation of this toolkit can be divided into the following for quick na
 <p align="center"><a href="http://www.slideshare.net/pankeshlinux/iotsuite-user-manual" target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/manual.JPG" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
-* A step-by-step video guide to develop a [smart Home application]  (https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite 
+* VideoGuide - A step-by-step guide to develop a [smart Home application]  (https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite 
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=nS_Je7IzPvM" target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/IoTSuite.JPG" 
