@@ -10,7 +10,14 @@ The documentation of this toolkit can be divided into the following for quick na
 
 * IoTSuite Setup and application development using IoTSuite - [user manuals]()
 
-* A step-by-step guide to develop a [smart Home application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite - [Youtube Video](https://www.youtube.com/watch?v=nS_Je7IzPvM)
+* A step-by-step guide to develop a [smart Home application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) using IoTSuite - 
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=nS_Je7IzPvM" target="_blank"><img src="https://raw.githubusercontent.com/pankeshlinux/imagesforwiki/master/ppt-defense-visio.png" 
+alt="IMAGE ALT TEXT HERE" width="340" height="280" border="10" /></a>
+</p>
+
+<!-- [Youtube Video](https://www.youtube.com/watch?v=nS_Je7IzPvM) -->
 
 <!-- # IoTSuite is depended on some external library. So before application development using IoTSuite, 
   users have to make his PC ready. See [setting up machine for IoTSuite]   (https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide) -->
