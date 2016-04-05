@@ -6,10 +6,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 IoTSuite demonstration at IPSN 2016  
 
-<p align="center">
-<a href="http://www.slideshare.net/pankeshlinux/iotsuite-a-framework-to-design-implement-and-deploy-iot-applications 
-" target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/poster.JPG
-" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
+<p align="center"><a href="http://www.slideshare.net/pankeshlinux/iotsuite-a-framework-to-design-implement-and-deploy-iot-applications"target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/poster.JPG" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
 
