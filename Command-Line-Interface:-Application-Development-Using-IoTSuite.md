@@ -11,7 +11,7 @@ This stage involves the following steps:
 
 1. Create ``vocab.mydsl`` file. 
 
-2. Write domain specification in ``vocab.mydsl`` file. (Examples are available ``IoTSuite\Examples`` )
+2. Write domain specification in ``vocab.mydsl`` file. (Examples are available ``IoTSuite\Examples``)
 
 <!--
 [For detail - how can developer write  vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
@@ -21,7 +21,9 @@ This stage involves the following steps:
 
 ### 2. **Compiling domain specification.** 
 
+<!--
 [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
+-->
 
 This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - ``compile-vocab-spec``)  (2) a path where you want to generates output. (for instance, ``C:\IoTSuite-Template\``)
 
@@ -38,14 +40,16 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 This stage involves the following steps:
 
-1. Create "**arch.txt**" file.
+1. Create ``arch.mydsl`` file.
 
-2. Write architecture specification in the "**arch.txt**" file. 
+2. Write architecture specification in the ``arch.mydsl`` file. (Examples are available ``IoTSuite\Examples``)
+
+<!--
    [For detail - how can developer write architecture specification, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Application_Architecture).]
 
-3. Copy the "**arch.txt**" file into "**Spec**" folder. You can find this folder in the directory 
-   where you put **IoTSuite** project. For instance, If you copy IoTSuite project in "D:/IoTSuite", 
-   you have to copy "**arch.txt**" file into the "D:/IoTSuite/Spec/" path.
+-->
+
+3. Copy the ``arch.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``arch.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
 
 ### 4. **Compiling architecture specification.** 
