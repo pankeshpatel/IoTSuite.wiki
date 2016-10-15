@@ -91,9 +91,16 @@ The following image shows the imported ``ApplicationLogic`` folder into EclipseI
 
 ![](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/WritingApplicationLogic-visio.png)
 
+## 6. **Specifying User Interaction Specification** 
+
+1. Create ``userinteraction.mydsl`` file.
+
+2. Write architecture specification in the ``userinteraction.mydsl`` file. (Examples are available ``IoTSuite\Examples``)
+
+3. Copy the ``userinteraction.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``arch.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
 
-### 6. **Specifying target deployment.** 
+## 6. **Specifying target deployment.** 
 
 1. Create "**deply.txt**" file.
 
