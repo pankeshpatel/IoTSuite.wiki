@@ -19,7 +19,7 @@ This stage involves the following steps:
 
 3. Copy the ``vocab.mydsl`` file into ``Spec`` folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``vocab.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
-### 2. **Compiling vocabulary specification.** 
+### 2. **Compiling domain specification.** 
 
 [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
 
