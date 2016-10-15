@@ -16,7 +16,7 @@ We provide IoTSuite in two versions:
 * **User version:** The aim of this version is to let users to develop IoT applications. Therefore, we provide  editors (with Error checking, Syntax coloring and highlighting, Code folding,  Outline/structured view etc.) as an interface to develop IoT. The interface hides internal details from the users and let users to focus on IoT application development.
 
 
-# Developer version
+## Developer version
 
 
 
