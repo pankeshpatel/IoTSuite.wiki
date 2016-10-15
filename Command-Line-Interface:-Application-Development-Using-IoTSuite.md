@@ -119,6 +119,38 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 3. Copy the ``deploy.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``userinteraction.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.  
 
+## 9. **Compiling target deployment** 
+
+This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - ``compile-deploy-spec``)  (2) a path where you want to generates output. (for instance, ``D:\IoTSuite-Template\``) 
+
+In Eclipse, you can invoke IoTSuite in the following way:
+
+ 1. Go to ``Run`` Menu > ``Run Configuration`` option > Press ``Argument`` Tab 
+ 2. Write the following two line command in the ``Argument`` tab, as shown in the above image domain and architecture specification. 
+
+## 10. **Writing User Interface Code** 
+
+
+
+## 11. Output of the Linker
+
+The output of the IoTSuite is a set of platform-specific projects for devices, specified in the deployment specification. These projects are not binaries. They need to be compiled, which can be done by any device-specific compiler designed for the target platform. 
+
+The linker module generates projects in to ``CodeForDeployment'' folder, which can be found in the ``D:\IoTSuite-Template`` folder. The following figure shows the content of ``CodeForDeployment`` folder, which can be deployed to devices. 
+
+![](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/output-of-linker-visio.png)
+
+<!--
+
+In the following, we present an output of the linker module 
+
+in case of  a [deployment scenario](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment) 
+of [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication).
+
+-->
+
+
+
 
 <!--
 
@@ -177,11 +209,3 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 -->
 
-### Output of the Linker
-
-The output of the linker is a set of platform-specific projects for devices, specified in the deployment specification. These projects are not binaries. They need to be compiled, which can be done by any device-specific compiler designed for the target platform. In the following, we present an output of the linker module in case of  a [deployment scenario](https://github.com/pankeshlinux/IoTSuite/wiki/Specifying_Target_Deployment) 
-of [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication).
-
-The linker module generates projects in to "**CodeForDeployment**" folder, which can be found in the "**Template**" folder.
-
-![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/output-of-linker-visio.png)
