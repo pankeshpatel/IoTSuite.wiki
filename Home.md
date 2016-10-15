@@ -57,8 +57,8 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
    * Up-to-date information on publications on IoTSuite is available at 
      [Google Scholar Page](https://scholar.google.co.in/citations?hl=en&user=F6gJdIAAAAAJ&view_op=list_works&sortby=pubdate).
    * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
-   * One Master thesis by Saurabh Chauhan from Institute of Engineering & Technology, Ahmedabad University,
-      Defended in May, 2016.
+   * One Master [thesis](https://arxiv.org/abs/1607.03245) by Saurabh Chauhan from 
+     Institute of Engineering & Technology, Ahmedabad University, Defended in May, 2016.
 
  
 
