@@ -22,7 +22,7 @@ To use the developer version, we have to follows the steps, mentioned below:
 
 * **Set up IoTSuite into Eclipse:** It describes steps to configure IoTSuite in Eclipse IDE. Refer the link [here](https://github.com/pankeshlinux/IoTSuite/wiki/Set-up:-Command-line-version-of--IoTSuite-in-Eclipse).
 
-* **Invoking IoTSuite using command-line:** It describes steps to run IoTSuite and generates output files. Refer the link [here](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite).
+* **Invoking IoTSuite using command-line:** It describes steps to run IoTSuite and generates output files. Refer the link [here](https://github.com/pankeshlinux/IoTSuite/wiki/Command-Line-Interface:-Application-Development-Using-IoTSuite).
 
 ## User version
 
