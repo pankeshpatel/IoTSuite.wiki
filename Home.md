@@ -57,7 +57,7 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
   <!--
   * Presentation - See our [presentations](http://www.slideshare.net/pankeshlinux/edit_my_uploads) 
      at various conferences, workshops, seminar, etc. 
-  --> 
+  -->
 
    * Up-to-date information on publications on IoTSuite is available at 
      [Google Scholar Page](https://scholar.google.co.in/citations?hl=en&user=F6gJdIAAAAAJ&view_op=list_works&sortby=pubdate).
