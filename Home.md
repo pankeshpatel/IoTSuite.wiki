@@ -51,9 +51,13 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
    -- A step-by-step guide to run IoTSuite using [Hello World Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) -->
 
 ## Academics
-   * Research - See our [publications](https://github.com/pankeshlinux/IoTSuite/wiki/research).
+  <!-- * Research - See our [publications](https://github.com/pankeshlinux/IoTSuite/wiki/research).
    * Presentation - See our [presentations](http://www.slideshare.net/pankeshlinux/edit_my_uploads) 
-     at various conferences, workshops, seminar, etc.
+     at various conferences, workshops, seminar, etc. --> 
+
+   * Up-to-date information on publications on IoTSuite is available at 
+     [Google Scholar Page](https://scholar.google.co.in/citations?hl=en&user=F6gJdIAAAAAJ&view_op=list_works&sortby=pubdate).
+
    * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
    * One Master thesis by Saurabh Chauhan from Institute of Engineering & Technology, Ahmedabad University,
       Defended in May, 2016.
