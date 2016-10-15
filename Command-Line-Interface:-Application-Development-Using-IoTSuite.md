@@ -136,7 +136,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 The output of the IoTSuite is a set of platform-specific projects for devices, specified in the deployment specification. These projects are not binaries. They need to be compiled, which can be done by any device-specific compiler designed for the target platform. 
 
-The linker module generates projects in to ``CodeForDeployment'' folder, which can be found in the ``D:\IoTSuite-Template`` folder. The following figure shows the content of ``CodeForDeployment`` folder, which can be deployed to devices. 
+The linker module generates projects in to ``CodeForDeployment`` folder, which can be found in the ``D:\IoTSuite-Template`` folder. The following figure shows the content of ``CodeForDeployment`` folder, which can be deployed to devices. 
 
 ![](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/output-of-linker-visio.png)
 
