@@ -47,7 +47,7 @@ To run IoTSuite, Eclipse has to be configured. For that go to "Run" Menu > "Run 
 ![](https://github.com/pankeshlinux/imagesforwiki/blob/master/ConfigureEclipseForIoTSuite.png)
 
 ## The next step, 
-Refer a step-by-step guide to run IoTSuite - [Commandline interface: Application Development using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Application_Development_Using_IoTSuite). 
+Refer a step-by-step guide to run IoTSuite - [Commandline interface: Application Development using IoTSuite](https://github.com/pankeshlinux/IoTSuite/wiki/Command-Line-Interface:-Application-Development-Using-IoTSuite). 
 
 
  
