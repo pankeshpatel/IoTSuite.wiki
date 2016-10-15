@@ -54,7 +54,10 @@ This stage involves the following steps:
 
 ### 4. **Compiling architecture specification.** 
 
+<!--
 [For understanding theory behind compiling architecture specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Architecture_Specification)]
+
+-->
 
 This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - "**compile-arch-spec**")  (2) a path where you want to generates output. (for instance, "**D:\Template\**")
 
@@ -63,7 +66,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
  2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
  3. Write the following two line command in the **Argument** tab, as shown in the following image.
 
-![Compiling architecture specification](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/compiling-architecture-specification.png)
+![Compiling architecture specification](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/compiling-architecture-specification.png)
 
 
 ### 5. **Implementing application logic.** 
@@ -81,7 +84,7 @@ The compilation of the architecture specification generates an **"architecture f
 The following image shows the imported **"ApplicationLogic"** folder into EclipseIDE and a place, where
 application developer writes application logic.
 
-![](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/WritingApplicationLogic-visio.png)
+![](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/WritingApplicationLogic-visio.png)
 
 
 
@@ -97,6 +100,7 @@ application developer writes application logic.
    you have to copy "**deply.txt**" file into the "D:/IoTSuite/Spec/" path.
 
 ### 7. **Mapping.** 
+
 
 [For understanding theory behind Mapping stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Mapping)]
 
