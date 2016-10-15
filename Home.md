@@ -9,12 +9,23 @@ The documentation of this toolkit can be divided into the following for quick na
 <p align="center"><a href="http://www.slideshare.net/pankeshlinux/iotsuite-a-framework-to-design-implement-and-deploy-iot-applications"target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/poster.JPG" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
-We provide IoTSuite in two version. 
+We provide IoTSuite in two versions: 
 
-* Developer version: 
+* **Developer version:** 
 
-* User version:
+The aim of this version is to let developers to extend IoTSuite with additional use cases. Therefore,
+we provide command-line interface and expose source code. We highly recommend to use this version for research and experiment purposes. 
 
+
+* **User version:** The aim of this version is to let users to develop IoT applications. Therefore, we provide  editors (with Error checking, Syntax coloring and highlighting, Code folding,  Outline/structured view etc.) as an interface to develop IoT. The interface hides internal details from the users and let users to focus on IoT application development.
+
+
+# Developer version
+
+
+
+
+## User version
 
 <!--
 * [Application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) 
