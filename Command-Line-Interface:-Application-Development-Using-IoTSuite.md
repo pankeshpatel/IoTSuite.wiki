@@ -97,14 +97,30 @@ The following image shows the imported ``ApplicationLogic`` folder into EclipseI
 
 2. Write architecture specification in the ``userinteraction.mydsl`` file. (Examples are available ``IoTSuite\Examples``)
 
-3. Copy the ``userinteraction.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``userinteraction.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
+3. Copy the ``userinteraction.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``userinteraction.mydsl`` file into the ``D:/IoTSuite/Spec/`` path. 
+
+
 
 ## 7. **Compiling user interaction specification.** 
 
-This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - ``compile-interaction-spec``)  (2) a path where you want to generates output. (for instance, ``D:\Template\``)
+This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - ``compile-interaction-spec``)  (2) a path where you want to generates output. (for instance, ``D:\Template\``) 
+
+In Eclipse, you can invoke IoTSuite in the following way:
+
+ 1. Go to ``Run`` Menu > ``Run Configuration`` option > Press ``Argument`` Tab 
+ 2. Write the following two line command in the ``Argument`` tab, as shown in the above image domain and architecture specification. 
 
 
-## 6. **Specifying target deployment.** 
+## 8. **Specifying target deployment.** 
+
+1. Create ``deploy.mydsl`` file.
+
+2. Write deployment specification in the ``deploy.mydsl`` file. (Examples are available ``IoTSuite\Examples``)
+
+3. Copy the ``deploy.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``userinteraction.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.  
+
+
+<!--
 
 1. Create "**deply.txt**" file.
 
@@ -157,7 +173,9 @@ In Eclipse, you can invoke IoTSuite in the following way:
  2. Go to "**Run**" Menu > "**Run Configuration**" > Press "**Argument**" Tab 
  3. Write the following two line command in the **Argument** tab, as shown in the following image.
 
-![Linking](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/linker.png)
+![Linking](https://raw.githubusercontent.com/pankeshlinux/IoTSuite/master/ToolSuite/documentation-images/linker.png) 
+
+-->
 
 ### Output of the Linker
 
