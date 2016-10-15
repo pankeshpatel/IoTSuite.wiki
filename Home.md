@@ -11,11 +11,7 @@ The documentation of this toolkit can be divided into the following for quick na
 
 We provide IoTSuite in two versions: 
 
-* **Developer version:** 
-
-The aim of this version is to let developers to extend IoTSuite with additional use cases. Therefore,
-we provide command-line interface and expose source code. We highly recommend to use this version for research and experiment purposes. 
-
+* **Developer version:** The aim of this version is to let developers to extend IoTSuite with additional use cases. Therefore, we provide command-line interface and expose source code. We highly recommend to use this version for research and experiment purposes. 
 
 * **User version:** The aim of this version is to let users to develop IoT applications. Therefore, we provide  editors (with Error checking, Syntax coloring and highlighting, Code folding,  Outline/structured view etc.) as an interface to develop IoT. The interface hides internal details from the users and let users to focus on IoT application development.
 
