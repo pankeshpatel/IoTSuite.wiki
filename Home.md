@@ -43,7 +43,7 @@ alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
      at various conferences, workshops, seminar, etc.
    * One defended PhD [thesis](http://tel.archives-ouvertes.fr/tel-00927150/) by Pankesh Patel, Nov.,2013.  
    * One Master thesis by Saurabh Chauhan from Institute of Engineering & Technology, Ahmedabad University,
-      Expected date of defense in May, 2016.
+      Defended in May, 2016.
 
  
 
