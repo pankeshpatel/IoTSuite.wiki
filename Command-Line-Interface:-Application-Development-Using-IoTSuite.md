@@ -5,7 +5,7 @@ See [set up guide] (https://github.com/pankeshlinux/IoTSuite/wiki/Set-up:-Comman
 
 Application development using IoTSuite involves the following steps:
 
-### 1. **Specifying domain vocabulary.** 
+### 1. **Specifying domain specification.** 
 
 This stage involves the following steps:
 
