@@ -14,7 +14,7 @@ Step 2: **Setup ANTLR 3.X into Eclipse**
 
 Step 3: **Download IoTSuite into Eclipse.** 
 
-We have been using the JRE version 6 (64-bit). So, users have to install JRE 6 in case they do not have. Configure JRE 6 in the build path. We have provided "jre-6u29-windows-x64.exe" file to install JRE 6 in your computer. 
+We have been using the JRE version 6 (64-bit). So, users have to install JRE 6 in case they do not have. Configure JRE 6 in the build path. We have provided ```jre-6u29-windows-x64.exe``` file to install JRE 6 in your computer. 
 
 Step 4: **Setup IoTSuite template in Computer.**
 
