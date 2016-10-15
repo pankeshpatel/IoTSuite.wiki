@@ -4,6 +4,7 @@ Setting up IoTSuite is four steps process
 2. Install ANTLR into Eclipse
 3. Download IoTSuite
 4. Setup Template folder
+5. Configure Eclipse for IoTSuite
 
 
 ### Download Eclipse
@@ -39,7 +40,8 @@ In order to generate a required framework, IoTSuite needs Template.
 IoTSuite uses a folder, where it generates programming framework. So, you have to setup Template folder. You can download the template folder [here](https://github.com/pankeshlinux/IoTSuite-Template). And put this folder to a specific path (E.g., D:\Template).
 -->
 
-##Configuring eclipse for IoTSuite
+### Configuring eclipse for IoTSuite
+
 To run IoTSuite, Eclipse has to be configured. For that go to "Run" Menu > "Run Configuration" > "Java Application" > Right click on "New" > Set Name "IoTSuite" > Set "Project" and "Main Class" as shown in the following screenshot.
 
 ![](https://github.com/pankeshlinux/imagesforwiki/blob/master/ConfigureEclipseForIoTSuite.png)
