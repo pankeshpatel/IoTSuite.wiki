@@ -72,9 +72,12 @@ In Eclipse, you can invoke IoTSuite in the following way:
 ![Compiling architecture specification](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/compiling-architecture-specification.png)
 
 
-### 5. **Implementing application logic.** 
+## 5. **Implementing application logic.** 
+<!--
 
 [For detail - how can developer write application logic, please refer this [link] (https://github.com/pankeshlinux/IoTSuite/wiki/Implementing_Application_Logic).]
+
+-->
 
 The compilation of the architecture specification generates an **"architecture framework"** in the **"ApplicationLogic"** folder, which can be found in the **"Template"** folder. To implement the application logic, a developer has to follow the following steps:
 
