@@ -9,6 +9,12 @@ The documentation of this toolkit can be divided into the following for quick na
 <p align="center"><a href="http://www.slideshare.net/pankeshlinux/iotsuite-a-framework-to-design-implement-and-deploy-iot-applications"target="_blank"><img src="https://github.com/pankeshlinux/imagesforwiki/blob/master/poster.JPG" alt="IMAGE ALT TEXT HERE" width="380" height="280" border="10" /></a>
 </p>
 
+We provide IoTSuite in two version. 
+
+* Developer version: 
+
+* User version:
+
 
 <!--
 * [Application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) 
