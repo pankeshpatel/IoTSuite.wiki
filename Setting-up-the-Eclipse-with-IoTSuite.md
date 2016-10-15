@@ -18,6 +18,6 @@ We have been using the JRE version 6 (64-bit). So, users have to install JRE 6 i
 
 Step 4: **Setup IoTSuite template in Computer.**
 
-In order to generate a required framework, IoTSuite needs Template. The template folder is available with IoTSuite as IoTSuite-Template.rar file. (We recommend to extract the rar file in C:\ driver).
+In order to generate a required framework, IoTSuite needs Template. The template folder is available with IoTSuite as `IoTSuite-Template.rar' file. (We recommend to extract the rar file in C:\ driver).
 
 Step 4: For use of IoTSuite -- see Application Development using IoTSuite
