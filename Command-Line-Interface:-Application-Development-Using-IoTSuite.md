@@ -9,17 +9,15 @@ Application development using IoTSuite involves the following steps:
 
 This stage involves the following steps:
 
-1. Create ``vocab.mydsl`` file.
+1. Create ``vocab.mydsl`` file. 
 
-2. Write domain specification in the ``vocab.mydsl`` file. 
+2. Write domain specification in the ``vocab.mydsl`` file. (Examples are available ``IoTSuite\Examples`` )
 
 <!--
 [For detail - how can developer write  vocabulary specification, please refer this [link]   (https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification).]
 -->
 
-3. Copy the ``vocab.mydsl`` file into ``Spec`` folder. You can find this folder in the directory 
-    where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, 
-    you have to copy ``vocab.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
+3. Copy the ``vocab.mydsl`` file into ``Spec`` folder. You can find this folder in the directory where you put `IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``vocab.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
 ### 2. **Compiling vocabulary specification.** 
 
@@ -31,7 +29,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
 <!--
  1. Please check the [Setup Guide](https://github.com/pankeshlinux/IoTSuite/wiki/SetUp_Guide) before go to the step 2. 
 -->
- 1. Go to ``Run'' Menu > ``Run Configuration`` > Press ``Argument`` Tab 
+ 1. Go to ``Run`` Menu > ``Run Configuration`` option > Press ``Argument`` Tab 
  2. Write the following two line command in the ``Argument`` tab, as shown in the following image.
    
 ![Compiling Vocabulary Specification](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/compiling-vocabulary-specification.png)
