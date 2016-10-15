@@ -22,6 +22,6 @@ The following are the primary contributors in IoTSuite till now:
 
 Email
 =====
-* Pankesh Patel [Homepage](https://sites.google.com/site/pankeshresearch/home): dr.pankesh.patel@gmail.com, 
+* Pankesh Patel [Homepage](https://in.linkedin.com/in/pankeshpatel): dr.pankesh.patel@gmail.com, 
 * Saurabh Chauhan [Homepage](https://in.linkedin.com/in/saurabhbchauhan) : chauhan.saurabh.b@gmail.com,
 * Dimitris Soukaras [Homepage](https://www.linkedin.com/in/soukaras) : dsoukaras@gmail.com,
