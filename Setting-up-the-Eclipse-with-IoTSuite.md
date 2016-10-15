@@ -1,4 +1,4 @@
-[comment]: <> IoTSuite is depended on some external library. So, Before downloading ToolSuite, users have to set-up.
+<> IoTSuite is depended on some external library. So, Before downloading ToolSuite, users have to set-up.
 
 Step 1: Download Eclipse **Helios**. We recommend to install **Eclipse IDE for Java EE Developers**  URL: http://eclipse.org/downloads/packages/release/helios/sr2 
 
