@@ -23,6 +23,8 @@ We provide IoTSuite in two versions:
 
 ## User version
 
+For user version, refer the following documents.
+
 <!--
 * [Application development process](https://github.com/pankeshlinux/IoTSuite/wiki/IoTApplication_Development_Process) 
  in IoTSuite using [Smart Home Application](https://github.com/pankeshlinux/IoTSuite/wiki/HelloWorldApplication) --> 
