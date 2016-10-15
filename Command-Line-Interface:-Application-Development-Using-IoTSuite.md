@@ -5,7 +5,7 @@ See [set up guide] (https://github.com/pankeshlinux/IoTSuite/wiki/Set-up:-Comman
 
 Application development using IoTSuite involves the following steps:
 
-### 1. **Specifying domain specification.** 
+## 1. **Specifying domain specification.** 
 
 This stage involves the following steps:
 
@@ -19,7 +19,7 @@ This stage involves the following steps:
 
 3. Copy the ``vocab.mydsl`` file into ``Spec`` folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``vocab.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
-### 2. **Compiling domain specification.** 
+## 2. **Compiling domain specification.** 
 
 <!--
 [For understanding theory behind compiling vocabulary specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Vocabulary_Specification)]
@@ -36,7 +36,7 @@ In Eclipse, you can invoke IoTSuite in the following way:
    
 ![Compiling Vocabulary Specification](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/compiling-vocabulary-specification.png)
    
-### 3. **Specifying application architecture.** 
+## 3. **Specifying application architecture.** 
 
 This stage involves the following steps:
 
@@ -52,7 +52,7 @@ This stage involves the following steps:
 3. Copy the ``arch.mydsl`` file into "**Spec**" folder. You can find this folder in the directory where you put ``IoTSuite`` project. For instance, If you copy IoTSuite project in ``D:/IoTSuite``, you have to copy ``arch.mydsl`` file into the ``D:/IoTSuite/Spec/`` path.
 
 
-### 4. **Compiling architecture specification.** 
+## 4. **Compiling architecture specification.** 
 
 <!--
 [For understanding theory behind compiling architecture specification stage, please refer this [link](https://github.com/pankeshlinux/IoTSuite/wiki/Compiling_Architecture_Specification)]
@@ -79,16 +79,15 @@ In Eclipse, you can invoke IoTSuite in the following way:
 
 -->
 
-The compilation of the architecture specification generates an **"architecture framework"** in the **"ApplicationLogic"** folder, which can be found in the **"Template"** folder. To implement the application logic, a developer has to follow the following steps:
+The compilation of the architecture specification generates an **"architecture framework"** in the ``ApplicationLogic`` folder, which can be found in the ``IoTSuite-Template`` folder. To implement the application logic, a developer has to follow the following steps:
 
-1. Import **"ApplicationLogic"** folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press Browse button >  Provide path of **"ApplicationLogic"** folder (in our case, it can be found in D:\Template\ApplicationLogic) > Finish ).
+1. Import ``ApplicationLogic`` folder into Eclipse IDE ( File > Import > Existing Projects into Workspace > Select root directory > Press Browse button >  Provide path of ``ApplicationLogic`` folder (in our case, it can be found in C:\IoTSuite-Template\ApplicationLogic) > Finish ).
 
-2. Open **"Logic"** package of the **"ApplicationLogic"** folder.
+2. Open ``Logic`` package of the ``ApplicationLogic`` folder.
 
-3. Write application logic in each generated files (i.e., LogicRoomAvgTemp.java, LogicRoomController.java)
+3. Write application logic in each generated files 
 
-The following image shows the imported **"ApplicationLogic"** folder into EclipseIDE and a place, where
-application developer writes application logic.
+The following image shows the imported ``ApplicationLogic`` folder into EclipseIDE and a place, where application developer writes application logic.
 
 ![](https://github.com/pankeshlinux/IoTSuite/blob/master/documentation-images/WritingApplicationLogic-visio.png)
 
