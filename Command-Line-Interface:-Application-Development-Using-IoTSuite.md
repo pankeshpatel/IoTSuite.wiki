@@ -59,7 +59,7 @@ This stage involves the following steps:
 
 -->
 
-This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - "**compile-arch-spec**")  (2) a path where you want to generates output. (for instance, "**D:\IoTSuite-Template\**")
+This stage involves the invoking IoTSuite from the command-line interface. The command involves two arguments: (1) Activity name (in our case - ``compile-arch-spec``)  (2) a path where you want to generates output. (for instance, ``D:\IoTSuite-Template\``)
 
 In Eclipse, you can invoke IoTSuite in the following way:
 <!--
